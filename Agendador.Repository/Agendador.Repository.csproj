@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Scripts\Bookings.cs" />
+    <Compile Remove="Scripts\BookingsAvailables.cs" />
+    <Compile Remove="Scripts\BookingsAvailablesTimes.cs" />
+    <Compile Remove="Scripts\Establishments.cs" />
+    <Compile Remove="Scripts\Professionals.cs" />
+    <Compile Remove="Scripts\Services.cs" />
+    <Compile Remove="Scripts\Users.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Repositories\FileRepository.cs~RF5c4aa0af.TMP" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Scripts\Users.cs" />
+    <None Include="Scripts\BookingsAvailables.cs" />
+    <None Include="Scripts\BookingsAvailablesTimes.cs" />
+    <None Include="Scripts\Bookings.cs" />
+    <None Include="Scripts\Services.cs" />
+    <None Include="Scripts\Professionals.cs" />
+    <None Include="Scripts\Establishments.cs" />
+    <None Include="Sqls\ProfessionalsSql.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.0.143" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="7.0.0" />
+    <PackageReference Include="MySql.Data" Version="8.0.33" />
+    <PackageReference Include="MySqlConnector" Version="2.2.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Agendador.Shared\Agendador.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

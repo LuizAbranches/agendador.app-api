@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Agendador.API", "Agendador.API\Agendador.API.csproj", "{89AE1651-2290-45C2-8141-9794EFF16871}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Agendador.Repository", "Agendador.Repository\Agendador.Repository.csproj", "{897EE5CE-8C77-4E42-A73E-58A7C7FEE64A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Agendador.Shared", "Agendador.Shared\Agendador.Shared.csproj", "{2B2E28CC-4309-46FA-8416-97634C4525DD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Agendador.Services", "Agendador.Services\Agendador.Services.csproj", "{5AAB524B-9C50-42FD-853C-1024430CE840}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89AE1651-2290-45C2-8141-9794EFF16871}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89AE1651-2290-45C2-8141-9794EFF16871}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89AE1651-2290-45C2-8141-9794EFF16871}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89AE1651-2290-45C2-8141-9794EFF16871}.Release|Any CPU.Build.0 = Release|Any CPU
+		{897EE5CE-8C77-4E42-A73E-58A7C7FEE64A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{897EE5CE-8C77-4E42-A73E-58A7C7FEE64A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{897EE5CE-8C77-4E42-A73E-58A7C7FEE64A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{897EE5CE-8C77-4E42-A73E-58A7C7FEE64A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B2E28CC-4309-46FA-8416-97634C4525DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B2E28CC-4309-46FA-8416-97634C4525DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B2E28CC-4309-46FA-8416-97634C4525DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B2E28CC-4309-46FA-8416-97634C4525DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AAB524B-9C50-42FD-853C-1024430CE840}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AAB524B-9C50-42FD-853C-1024430CE840}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AAB524B-9C50-42FD-853C-1024430CE840}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AAB524B-9C50-42FD-853C-1024430CE840}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9F99AF9F-0CD7-497B-B47E-2A2CEB17D4C5}
+	EndGlobalSection
+EndGlobal
