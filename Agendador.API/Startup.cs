@@ -29,6 +29,17 @@ namespace Agendador
 
         public void ConfigureServices(IServiceCollection services)
         {
+            services.AddCors(options =>
+            {
+                options.AddPolicy("AllowReactLocalhost", builder =>
+                {
+                    builder
+                        .WithOrigins("http://localhost:3000")
+                        .AllowAnyHeader()
+                        .AllowAnyMethod();
+                });
+            });
+
             services.AddControllers();
 
             var connStr = Configuration.GetConnectionString("Default")
@@ -76,7 +87,6 @@ namespace Agendador
                 // (Opcional) evita conflito de nomes de schema
                 c.CustomSchemaIds(t => t.FullName);
             });
-
         }
 
         public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
@@ -93,6 +103,8 @@ namespace Agendador
                 c.SwaggerEndpoint("/swagger/v1/swagger.json", "Agendador.app API v1");
                 c.RoutePrefix = "swagger"; // UI em /swagger
             });
+
+            app.UseCors("AllowReactLocalhost");
 
             app.UseHttpsRedirection();
 
