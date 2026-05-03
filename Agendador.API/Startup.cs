@@ -77,7 +77,7 @@ namespace Agendador
                 c.SwaggerDoc("v1", new OpenApiInfo
                 {
                     Title = "Agendador.app API",
-                    Version = "v1",
+                    Version = "v1.4",
                     Description = "Swagger/OpenAPI em ASP.NET Core 3.1"
                 });
 
@@ -103,7 +103,7 @@ namespace Agendador
             app.UseSwagger();
             app.UseSwaggerUI(c =>
             {
-                c.SwaggerEndpoint("/swagger/v1/swagger.json", "Agendador.app API v1.2");
+                c.SwaggerEndpoint("/swagger/v1/swagger.json", "Agendador.app API v1.4");
                 c.RoutePrefix = "swagger"; // UI em /swagger
             });
 
